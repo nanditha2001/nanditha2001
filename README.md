@@ -35,7 +35,7 @@ I'm interested in developing reliable AI-powered applications that solve real-wo
 - **GitHub:** https://github.com/nanditha2001
 - **Portfolio:** https://vibrant-portfolio-reddi.lovable.app
 
-📫 Open to remote freelance projects and part-time opportunities.
+📫 Open to full-time opportunities, remote freelance projects, and part-time AI/Software Engineering roles.
 
 <!--
 **nanditha2001/nanditha2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
